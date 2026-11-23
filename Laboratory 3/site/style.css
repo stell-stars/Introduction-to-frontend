@@ -6,9 +6,12 @@ body {
     margin: 0%;
 }
 
+/* Свойства шапки*/
+
 .header_logo_nav {
     display: flex;
     gap: 3%;
+    padding: 10px;
 }
 
 .logo {
@@ -16,7 +19,11 @@ body {
     border-radius: 15px;
 }
 
-nav {
+.logo_text{
+    text-align: center;
+}
+
+.nav_menu_main {
     width: 300;
     margin: 0 auto;
     padding: 5px;
@@ -28,31 +35,38 @@ nav {
     box-shadow: 0 4px 15px #15223365;
 }
 
-nav ul {
+.nav_menu_main ul {
     display: flex;
     gap: 20px;
     list-style: none;
 }
 
-.button_nav {
+.button_main_nav {
     background-color: #9abce6;
     border-radius: 10px;
     text-decoration: none;
     transition: 0.1s;
     color: #000000;
     text-decoration: none;
+    padding: 7px;
 }
 
-.button_nav:hover {
+.button_main_nav:hover {
     box-shadow: 0 4px 15px #101b2944;
     background-color: #c7dbf3;
 }
 
-nav a {
+.nav a {
     color: #5f6874;
     text-decoration: none;
 }
 
+
+
+/* Свойства основной части страниц*/
+main{
+    padding: 10px;
+}
 
 main a {
     text-decoration: underline;
@@ -101,6 +115,8 @@ p {
     padding: 2%;
     border-radius: 10px;
 }
+
+/* Свойства футера*/
 
 footer {
     background-color: #031b38;
