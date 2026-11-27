@@ -8,37 +8,44 @@ body {
 
 /* Свойства шапки*/
 
-.header_logo_nav {
+.header_logo_and_nav {
     display: flex;
-    gap: 3%;
+    align-items: center;
     padding: 10px;
 }
 
 .logo {
+    display: grid;
+    align-items: center;
     box-shadow: 0 4px 15px #15223365;
     border-radius: 15px;
+    margin: 0px 25px 0px 50px;
+    width: 30%;
 }
 
-.logo_text{
-    text-align: center;
+.logo_image img{
+    border-radius: 30px;
 }
 
 .nav_menu_main {
-    width: 300;
-    margin: 0 auto;
-    padding: 5px;
+    width: 70%;
+    margin: 0;
     background-color: #64a3f0e1;
     border-radius: 15px;
-    text-align: center;
-    gap: 20px;
     list-style: none;
     box-shadow: 0 4px 15px #15223365;
+    padding: auto;
+    margin: 0px 50px 0px 25px;
 }
 
 .nav_menu_main ul {
     display: flex;
+    align-items: center;
+    margin: 0;
     gap: 20px;
     list-style: none;
+    padding: 20px;
+    
 }
 
 .button_main_nav {
@@ -97,6 +104,7 @@ p {
     text-align: justify;
 }
 
+/*Элементы на отдельных страницах*/
 .accounts ul {
     display: flex;
     gap: 20px;
@@ -114,6 +122,10 @@ p {
     background-color: #9ebfe9;
     padding: 2%;
     border-radius: 10px;
+}
+
+.images_main img{
+    border-radius: 15px;
 }
 
 /* Свойства футера*/
