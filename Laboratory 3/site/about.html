@@ -8,30 +8,28 @@
     </head> 
     <body>
 
-        <!--------------------Шапка-------------------->
+      <!--------------------Шапка-------------------->
         <header>
-            <div class="header_logo_and_nav">
-                <div class="logo">
-                    <a href="index.html" title="Перейти на Главную"><div class="logo_image"><img src="images/logo.jpeg" alt="Логотип визитки студента" width="50"></div></a>
-                    <div class="logo_text">Студент университета</div>
-                </div>
-
-                <nav class="nav_menu_main">
-                    <ul>
-                        <li><a href="index.html" title="Перейти на страницу Главная"><div class="button_main_nav">Главная</div></a></li>
-                        <li><a href="about.html" title="Перейти на страницу Обо мне"><div class="button_main_nav">Обо мне</div></a></li>
-                        <li><a href="friends.html" title="Перейти на страницу Друзья"><div class="button_main_nav">Друзья</div></a></li>
-                        <li><a href="hobbies.html" title="Перейти на страницу Увлечения"><div class="button_main_nav">Увлечения</div></a></li>
-                        <li><a href="group.html" title="Перейти на страницу Группа"><div class="button_main_nav">Группа</div></a></li>
-                    </ul>
-                </nav>
+            <div class="logo" id="site-logo">
+                <div class="logo_image"><a href="index.html" title="Перейти на Главную"><img src="images/logo.jpeg" alt="Логотип визитки студента" width="50"></a></div>
+                <div class="logo_text">Студент университета</div>
             </div>
+
+            <nav class="nav_menu_main">
+                <ul>
+                    <li><a href="index.html" title="Перейти на страницу Главная"><div class="button_main_nav">Главная</div></a></li>
+                    <li><a href="about.html" title="Перейти на страницу Обо мне"><div class="button_main_nav">Обо мне</div></a></li>
+                    <li><a href="friends.html" title="Перейти на страницу Друзья"><div class="button_main_nav">Друзья</div></a></li>
+                    <li><a href="hobbies.html" title="Перейти на страницу Увлечения"><div class="button_main_nav">Увлечения</div></a></li>
+                    <li><a href="group.html" title="Перейти на страницу Группа"><div class="button_main_nav">Группа</div></a></li>
+                </ul>
+            </nav>
         </header>
 
         <!--------------------Начало основного блока-------------------->
         <main>
 
-            <article>
+            <article class="quick_links">
                 <h2>Быстрые ссылки для перехода по странице</h2>
                 <ul>
                     <li><a href="about.html#биография" title="Перейти в раздел Биография">Биография</a></li>
@@ -45,11 +43,9 @@
                 <p>
                     Я являюсь студентом вуза под названием СКФУ. Обучаюсь по направлению подготовки "Программная инженерия".
                 </p>
-                <aside>
-                    <p>
-                        До того, как я поступил в университет, я учился <em>целых</em> 11 лет в обычной школе.
-                    </p>
-                </aside>
+                <p>
+                    <mark class="highlight">До того, как я поступил в университет, я учился <em>целых</em> 11 лет в обычной школе.</mark>
+                </p>
                 
                 <div>
                     <div class="images_main">
@@ -96,8 +92,8 @@
                 <article class="accounts">
                     <h2 id="аккаунты">Мои аккаунты</h2>
                     <ul>
-                        <li><a href="https://github.com/stell-stars" title="Мой профиль GitHub" target="_blank"><img src="https://www.svgrepo.com/show/448447/github.svg" alt="Ссылка на GitHub" width="40"></a></li>
-                        <li><a href="https://vk.ru/id1030943283" title="Мой профиль ВК" target="_blank"><img src="https://avatars.mds.yandex.net/i?id=5df72f79db93fe94f8b6a01bc3ba3750852289b6-5491961-images-thumbs&n=13" alt="Ссылка на ВК" width="40"></a></li>
+                        <li><a href="https://github.com/stell-stars" title="Мой профиль GitHub" target="_blank"><img src="images/GitHub.png" alt="Ссылка на GitHub" width="40"></a></li>
+                        <li><a href="https://vk.ru/id1030943283" title="Мой профиль ВК" target="_blank"><img src="images/VK.png" alt="Ссылка на ВК" width="40"></a></li>
                     </ul>
                 </article>
             </section>
@@ -106,7 +102,7 @@
 
   <!--------------------Футер-------------------->
         <footer>
-            <p>Некоторые изображения созданы ИИ.</p>
+            <p>Изображения созданы ИИ.</p>
             <p>© 2026 - Все права защищены.</p>
         </footer>
     </body> 
